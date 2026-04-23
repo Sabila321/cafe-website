@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe webiste</title>
+     <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+      <!-- <a href="menu.html"></a>   -->
+   <style>
+      body {
+        /* background-color:rgb(140, 25, 25); */
+        /* margin: 0px;
+        padding: 0px; */
+        /* background-color: tomato; */
+        background-color: rgb(114, 21, 21);
+      }
+      
+    .nav{
+      
+      display: flex;
+      gap: 10%;
+      list-style: none;
+      justify-items: center;
+      align-items: center;
+      padding: auto;
+      margin-top: -5%;
+      padding: 10px 20% ;
+      margin-top: -4.5%;
+      font-size: 20px;
+      cursor: pointer;
+      font-weight: lighter;
+      /* color: aliceblue; */
+      justify-content: space-between;
+      margin-left: 30%;
+    }
+    
+img {
+  /* width: 80%; */
+  /* max-width: 600px; */
+  /* border-radius: 15px; */
+  /* margin-bottom: 10%; */
+  display: block;
+  margin-left: 60%;
+  margin-right: 20%;
+  padding: 5%;
+ width: 30%;
+  /* min-height: 100vh;
+  background: var(--primary-color); */
+  /* filter: brightness(0.7) sepia(0.5) hue-rotate(0deg) saturate(1.5); */
+   /* background-color: rgba(140, 25, 25, 0.4); */
+  /* filter: hue-rotate(170deg); */
+
+
+}
+.lable {
+  margin-top: -25%;
+  font-size: 40px;
+  font-family: 'Pacifico', cursive;
+  color: chocolate;
+  margin-left: 5%;
+}
+.p{
+  font-size: 25px;
+  margin-top: -3%;
+  margin-left: 5%;
+  color: aliceblue;
+}
+.s{
+  margin: -0.5%;
+  margin-left: 5%;
+  color: aliceblue;
+}
+.hero {
+  margin: 20px; 
+  margin-right: -5;
+  margin-left: -0.30%;
+  margin-left: 5%;
+  border-radius: 30px;
+  font-size: 110%;
+  background-color: rgb(218, 110, 33);
+  color: aliceblue;
+  border-color: aliceblue;
+  
+  
+}
+.v{
+  border-radius: 20px ;
+  font-size: 110%;
+  background-color: rgb(218, 110, 33);
+  color: aliceblue;
+  border-color: aliceblue;
+  border-radius: 30px;
+  
+}
+.hero:hover {
+  background-color: rgb(114, 21, 21);;
+  color: black;
+}
+.v:hover {
+   background-color: rgb(114, 21, 21);;
+  color: black;
+}
+.pages:hover{
+   background-color: rgba(255, 255, 0, 0.858);
+   border-radius: 50px;
+   border-radius: 80px;
+   font-size: 100%;
+   border: 50px;
+   color: black;
+   /* padding-left: 10px;
+   padding-right: 10px; */
+   /* border-color: black; */
+   /* margin-top: 15px;
+   margin-bottom: 15px; */
+   /* font-size: 110%; */
+   padding-left: 1.5px;
+   padding-right: 1.5px;
+   padding-top: 1.5px;
+   padding-bottom: 1.5px; 
+  
+  
+  
+  
+   /* transform: scale(1.1); */
+   box-sizing: border-box;
+  
+ 
+   /* border: 2px solid transparent;  */
+ 
+}
+.page2:hover{
+  background-color: rgba(255, 255, 0, 0.858);
+  color: black;
+ border-radius: 50px;
+ font-size: 100%;
+ size: 20%;
+  padding-left: 1.5px;
+   padding-right: 1.5px;
+   padding-top: 1.5px;
+   padding-bottom: 1.5px; 
+  
+ 
+  
+
+
+}
+.page3:hover{
+  background-color: rgba(255, 255, 0, 0.858);
+  color: black;
+ border-radius: 50px;
+ font-size: 100%;
+ size: 20%;
+ /* padding: 0px 15px;
+  display: inline-block; */
+  padding-left: 1.5px;
+   padding-right: 1.5px;
+   padding-top: 1.5px;
+   padding-bottom: 1.5px; 
+  
+}
+#page4:hover {
+  background-color: rgba(255, 255, 0, 0.858);
+  color: black;
+ border-radius: 50px;
+ font-size: 100%;
+ size: 20%;
+ /* padding: 0px 15px;
+  display: inline-block; */
+   padding-left: 1.5px;
+   padding-right: 1.5px;
+   padding-top: 1.5px;
+   padding-bottom: 1.5px; 
+  
+ 
+ 
+}
+#page5:hover{
+  background-color: rgba(255, 255, 0, 0.858);
+  color: black;
+ border-radius: 50px;
+ font-size: 100%;
+ size: 20%;
+ /* padding: 0px 15px;
+  display: inline-block; */
+    padding-left: 1.5px;
+   padding-right: 1.5px;
+   padding-top: 1.5px;
+   padding-bottom: 1.5px; 
+  
+}
+#page6:hover {
+  background-color: rgba(255, 255, 0, 0.858);
+  color: black;
+ border-radius: 60px;
+ font-size: 100%;
+ size: 20%;
+/* padding: 0px 15px;
+ display: inline-block; */
+ /* transform: translateY(-5px); */
+ padding-left: 1.5px;
+   padding-right: 1.5px;
+   padding-top: 1.5px;
+   padding-bottom: 1.5px; 
+  
+}
+.nav{
+   /* transform: translateY(-5px); */
+   font-size: 120%;
+   border-radius: 50%;
+   /* padding: 0px 0px; */
+    /* transform: scale(1.15);  */
+    /* box-sizing: 50%; */
+   
+}
+.head{
+   transform: translateY(-5px);
+
+}
+/* img{
+  
+  background-color: brown;
+  padding: 10px;
+} */
+ .img{
+  min-height: 100vh;
+  background: var(--primary-color);
+ }
+ .pages{
+  color: aliceblue;
+ }
+ .page2{
+  color: aliceblue;
+ }
+ .page3{
+  color: aliceblue;
+ }
+ #page4{
+  color: aliceblue;
+
+ }
+ #page5{
+  color: aliceblue;
+ }
+ #page6{
+  color: aliceblue;
+ }
+ .head{
+  color: aliceblue;
+
+ }
+ .hero{
+  font-size: 15px;
+  width: 12%;
+  padding: 1%;
+
+
+  
+ }
+ .v{
+  font-size: 15px;
+  width: 12%;
+  padding: 1%;
+  /* border-radius: 30%; */
+
+ }
+ /* @media screen and(max-width:900deg) {
+  .nav{
+    display: block;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100px;
+    height: 300%;
+  } */
+   .pages a {
+    color: aliceblue;
+    text-decoration: none;
+   }
+   .page2 a {
+    color: aliceblue;
+    text-decoration: none;
+   }
+   .page3 a{
+    color: aliceblue;
+    text-decoration: none;
+   }
+   .pages :hover  {
+    color: black;
+
+   }
+   .page2 :hover{
+    color: black;
+   }
+   .page3 :hover {
+    color: black;
+   }
+   #page4 :hover {
+    color: black;
+    background-color: rgba(255, 255, 0, 0.858);
+   }
+   #page4 a{
+    color: aliceblue;
+    text-decoration: none;
+   color: aliceblue;
+ 
+ border-radius: 60px;
+ font-size: 100%;
+ size: 20%;
+
+   }
+   #page4 a{
+  text-decoration: none;
+ 
+}
+#page5 a{
+  text-decoration: none;
+  list-style: none;
+  color: aliceblue;
+}
+#page6 a {
+  text-decoration: none;
+  text-decoration-line: none;
+  color: white;
+
+}
+
+ 
+ 
+ 
+      
+    </style>
+</head>
+
+<body>
+    <header class="head">
+        <h2>☕Calm Cafe</h2>
+        
+    
+      <ul class="nav">
+        <li class="pages"> <a href="index.html"> Home </a></li>
+        <li class="page2"><a href="menu.html">Menu</a></li>
+        <li class="page3"><a href="about.html">About</a></li>
+        <li id="page4"><a href="contact.html">Contact </a></li>
+        <li id="page5"><a href="pictures.html">pictures</a></li>
+        <li id="page6">  <a href="Testimonials.html">Testimonials</a></li>
+      </ul>
+    </header>
+    
+     <img src="images/first.png" alt="coffe pic">
+     
+    <h3 class="lable">Best coffee</h3>
+    <h3 class="p">Make Your Day Great With Our <br>Special Coffe!</h3>
+    <p class="s">Calm Cafe is a peaceful place where you can relax, unwind, and enjoy freshly brewed coffee in a soothing <br> Freshly brewed coffee, crafted to calm your soul ☕</p>
+
+    <button class="hero">Order Now</button>
+     <button class="v">Contact Us</button>
+
+    
+   
+    
+</body>
+</html>
